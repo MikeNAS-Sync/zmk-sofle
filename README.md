@@ -1,4 +1,3 @@
 
-Sofle - Enthium v14 (Nordic) - Miryoku Layers
-
+Sofle - Enthium v15 (Nordic)
 ![Keymap](sofle.png)
